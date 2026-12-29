@@ -1,0 +1,19 @@
+
+{
+  "version": 1,
+  "name": "My Custom Games",
+  "games": [
+    {
+      "id": "PPSA25414",
+      "title": "Nine Sols",
+      "platform": "ps5",
+      "releases": [
+        {
+          "url": "https://akirabox.com/download/e1.LA6ncaBXaUBaJFyYtH3QPPQMZRffliCI--9XuwrCIPInENQ9nYOZAkVAixFjjB_mEiWuZEgshWWaPBKBUV7LmXXQuAyvUSDhshunOPzvuU5bAU6nbRiq4KFKrbNKvy0qVI-ObRKnaTDcNXE-nbJVhAMtFkP2z0Ncz7nZFinbmZKsN7_Bn-rRiOBK0fBLjGv9PlxpitGLcHIhPvh0YBCqo8Z1zmDbd7SsKn8_WaC8d1s9Gj9uu7LWQrrIattxKZLJW9HOq08P9qZEKJdpgxVb9siuQ4l2VG46NNjKx7aaTbYVxOiGpDSC0kMZenbSQMNuz1U0_Ov_9-0oFdpuuPLTybW2_ewo_HgarEIbaqCoh5sEEjlL1DG1cMRmpq8Ut-vF/%28DLPSGAME.COM%29--PPSA25414.rar",
+          "version": "01.600.000",
+          "format": "fpkg"
+        }
+      ]
+    }
+  ]
+}
